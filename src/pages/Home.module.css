@@ -1,0 +1,327 @@
+/* ── HERO ── */
+.hero { background: #fff; overflow: hidden; }
+
+.heroInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.heroText { max-width: 500px; }
+
+.heroTitle {
+  font-family: 'Bebas Neue', 'Inter', sans-serif;
+  font-size: 52px;
+  font-weight: 400;
+  color: #1B1B1B;
+  line-height: 1.08;
+  margin: 0 0 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.heroSubtitle {
+  font-size: 14px;
+  color: #697585;
+  line-height: 1.6;
+  margin: 0 0 32px;
+}
+
+.heroBtn {
+  display: inline-flex;
+  align-items: center;
+  background: #6477D4;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 14px 36px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.heroBtn:hover { background: #5364C0; transform: translateY(-1px); }
+
+.heroImage { display: flex; justify-content: flex-end; align-items: center; }
+
+.heroImg { width: 100%; max-width: 480px; height: auto; }
+
+/* ── SHARED ── */
+.sectionTitle {
+  font-family: 'Bebas Neue', 'Inter', sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #1B1B1B;
+  margin: 0 0 40px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ── WHY ── */
+.whySection { background: #fff; }
+
+.whyInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px 0;
+}
+
+.carouselRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.arrowBtn {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #d0d0d0;
+  background: #fff;
+  color: #333;
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  line-height: 1;
+  padding: 0 0 2px;
+}
+
+.arrowBtn:hover:not(:disabled) { background: #029491; border-color: #029491; color: #fff; }
+.arrowBtn:disabled { opacity: 0.25; cursor: not-allowed; }
+
+.carouselTrack {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  flex: 1;
+}
+
+.whyCard {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: box-shadow 0.2s;
+}
+
+.whyCard:hover { box-shadow: 0 4px 20px rgba(2,148,145,0.1); }
+
+.whyIcon { width: 48px; height: 48px; flex-shrink: 0; }
+
+.whyIconImg { width: 48px; height: 48px; object-fit: contain; }
+
+.whyCardText {
+  font-size: 13px;
+  color: #697585;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.whyIllustration {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.whyIllustrationImg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ── RATES ── */
+.ratesSection { background: #fff; padding: 0; }
+
+.ratesInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px 80px;
+}
+
+.ratesSectionTitle {
+  font-family: 'Bebas Neue', 'Inter', sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #1B1B1B;
+  margin: 0 0 40px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.ratesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* Rate card: two-section design */
+.rateCard {
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e8e8e8;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.rateCard:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+
+.rateCardCurrent {
+  border: 2px solid #F5A623;
+}
+
+/* Colored top header */
+.rateHeader {
+  padding: 24px 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.rateName {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.rateSubtitle {
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.rateIcon {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* White body */
+.rateBody {
+  background: #fff;
+  padding: 20px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  position: relative;
+}
+
+.currentBadge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: #029491;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.ratePriceRow {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.ratePrice {
+  font-size: 30px;
+  font-weight: 900;
+  color: #1B1B1B;
+}
+
+.rateOldPrice {
+  font-size: 18px;
+  color: #B0B0B0;
+  text-decoration: line-through;
+}
+
+.rateMonthly {
+  font-size: 12px;
+  color: #697585;
+  margin: 0 0 20px;
+}
+
+.rateFeaturesTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1B1B1B;
+  margin: 0 0 12px;
+}
+
+.rateFeatures {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.featureItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.rateBtn {
+  border: none;
+  border-radius: 5px;
+  padding: 13px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s;
+  width: 100%;
+}
+
+.rateBtn:hover { opacity: 0.88; transform: translateY(-1px); }
+
+.rateBtnGray {
+  background: #EFEFF0;
+  color: #1B1B1B;
+}
+
+.rateBtnBlue {
+  background: #5970FF;
+  color: #fff;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .heroInner { padding: 48px 28px 32px; }
+  .whyInner { padding: 48px 28px 0; }
+  .ratesInner { padding: 48px 28px 60px; }
+  .heroTitle { font-size: 40px; }
+}
+
+@media (max-width: 900px) {
+  .heroInner { grid-template-columns: 1fr; padding: 40px 20px; text-align: center; }
+  .heroImage { justify-content: center; order: -1; }
+  .heroTitle { font-size: 34px; }
+  .carouselTrack { grid-template-columns: 1fr; }
+  .ratesGrid { grid-template-columns: 1fr; max-width: 420px; }
+}
+
+@media (max-width: 600px) {
+  .heroTitle { font-size: 28px; }
+  .sectionTitle, .ratesSectionTitle { font-size: 32px; }
+}

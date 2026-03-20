@@ -1,0 +1,384 @@
+.page {
+  background: #fff;
+  flex: 1;
+}
+
+.pageInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px 80px;
+}
+
+/* ── SEARCHING BANNER ── */
+.searchingBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  margin-bottom: 60px;
+}
+
+.searchingText h1 {
+  font-family: 'Bebas Neue', 'Inter', sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  color: #1B1B1B;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 16px;
+  line-height: 1.1;
+}
+
+.searchingText p {
+  font-size: 15px;
+  color: #697585;
+  margin: 0;
+}
+
+.searchingIllustration {
+  flex-shrink: 0;
+  width: 260px;
+}
+
+/* ── SUMMARY ── */
+.summarySection {
+  margin-bottom: 60px;
+}
+
+.summaryTitle {
+  font-family: 'Bebas Neue', 'Inter', sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: #1B1B1B;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 6px;
+}
+
+.foundCount {
+  font-size: 13px;
+  color: #697585;
+  margin: 0 0 20px;
+}
+
+/* ── Histogram carousel ── */
+.histCarousel {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.histBtn {
+  background: transparent;
+  color: #353840;
+  border: 1px solid rgba(53,56,64,0.3);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.histBtn:hover:not(:disabled) {
+  background: #029491;
+  border-color: #029491;
+  color: #fff;
+}
+
+.histBtn:disabled {
+  opacity: 0.25;
+  cursor: not-allowed;
+}
+
+/* Horizontal table */
+.histTable {
+  flex: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #029491;
+  min-width: 0;
+}
+
+.histRow {
+  display: grid;
+  grid-template-columns: 120px repeat(7, 1fr);
+  border-bottom: 1px solid #E0E0E0;
+  background: #fff;
+}
+
+.histRow:last-child {
+  border-bottom: none;
+}
+
+.histCell {
+  padding: 14px 10px;
+  font-size: 13px;
+  color: #1B1B1B;
+  text-align: center;
+  border-right: 1px solid #E0E0E0;
+}
+
+.histCell:last-child {
+  border-right: none;
+}
+
+/* Label column — teal background, white text, for ALL rows */
+.histLabelCell {
+  background: #029491;
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+  border-right: 2px solid #029491;
+}
+
+.histDateCell {
+  font-size: 12px;
+  color: #353840;
+}
+
+/* These classes no longer override label — data cells stay white */
+.histRowTeal {}
+.histRowRisk {}
+
+/* ── Loader ── */
+.loader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 60px 24px;
+  color: #697585;
+  font-size: 15px;
+}
+
+.spinner {
+  width: 44px;
+  height: 44px;
+  border: 4px solid rgba(0,0,0,0.1);
+  border-top-color: #029491;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error {
+  color: #FF6B6B;
+  font-size: 15px;
+  padding: 20px 0;
+}
+
+.empty {
+  color: #697585;
+  font-size: 15px;
+  padding: 20px 0;
+}
+
+/* ── PUBLICATIONS ── */
+.docsSection { /* container */ }
+
+.docsTitle {
+  font-family: 'Bebas Neue', 'Inter', sans-serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: #1B1B1B;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin: 0 0 24px;
+}
+
+.docsList {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.docCard {
+  background: #fff;
+  border: 1px solid #E8E8E8;
+  border-radius: 10px;
+  padding: 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 390px;
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+
+.docCard:hover {
+  box-shadow: 0 6px 28px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.cardDate {
+  font-size: 12px;
+  color: #697585;
+}
+
+.cardSource {
+  font-size: 12px;
+  font-weight: 600;
+  color: #029491;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.cardSource:hover { opacity: 0.75; }
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1B1B1B;
+  margin: 0;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cardTitle a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.cardTitle a:hover {
+  color: #029491;
+  text-decoration: underline;
+}
+
+.cardTags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.tagTech    { background: #E8F8F7; color: #029491; }
+.tagAnnounce { background: #D1FAE5; color: #065F46; }
+.tagDigest  { background: #FEF3C7; color: #92400E; }
+
+.cardContent {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.65;
+  flex: 1;
+  overflow: hidden;
+  position: relative;
+  margin: 0;
+}
+
+.cardContent::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 60px;
+  background: linear-gradient(transparent, #fff);
+  pointer-events: none;
+}
+
+
+.cardFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.readBtn {
+  background: #029491;
+  color: #fff;
+  text-decoration: none;
+  padding: 9px 18px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.15s;
+  white-space: nowrap;
+}
+
+.readBtn:hover {
+  background: #017a77;
+  transform: translateY(-1px);
+}
+
+.wordCount {
+  font-size: 12px;
+  color: #697585;
+}
+
+/* ── Pagination ── */
+.showMoreBtn {
+  display: block;
+  margin: 36px auto 0;
+  background: #6477D4;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 14px 60px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.showMoreBtn:hover {
+  background: #5364C0;
+  transform: translateY(-1px);
+}
+
+.allLoaded {
+  text-align: center;
+  color: #697585;
+  font-size: 14px;
+  margin-top: 28px;
+  padding: 12px;
+  background: #F5F5F5;
+  border-radius: 8px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+  .pageInner { padding: 48px 28px 64px; }
+  .histRow { grid-template-columns: 100px repeat(7, 1fr); }
+  .searchingIllustration { width: 200px; }
+}
+
+@media (max-width: 768px) {
+  .pageInner { padding: 40px 20px 56px; }
+  .docsList { grid-template-columns: 1fr; }
+  .histRow { grid-template-columns: 90px repeat(4, 1fr); }
+  .docCard { padding: 16px; }
+  .searchingBanner { flex-direction: column-reverse; gap: 20px; }
+  .searchingIllustration { width: 160px; }
+  .searchingText h1 { font-size: 36px; }
+}
+
+@media (max-width: 500px) {
+  .pageInner { padding: 32px 16px 48px; }
+  .histRow { grid-template-columns: 80px repeat(3, 1fr); }
+}

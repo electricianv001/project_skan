@@ -1,0 +1,251 @@
+.page {
+  background: #fff;
+  flex: 1;
+}
+
+.pageInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 40px 80px;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 40px;
+  align-items: start;
+}
+
+.pageLeft {
+  min-width: 0;
+}
+
+.title {
+  font-family: 'Bebas Neue', 'Inter', sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  color: #1B1B1B;
+  text-transform: uppercase;
+  line-height: 1.1;
+  margin: 0 0 12px;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #697585;
+  margin: 0 0 32px;
+  line-height: 1.5;
+}
+
+/* ── Form card ── */
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 32px 32px 24px;
+  border: 1px solid #D3D3D3;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 32px;
+}
+
+.formLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formRight {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+/* ── Field ── */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #1B1B1B;
+}
+
+.required { color: #E63946; }
+
+.input {
+  border: 1px solid #D0D0D0;
+  border-radius: 4px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+  color: #1B1B1B;
+  background: #fff;
+  width: 100%;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.input:focus { border-color: #029491; }
+.input::placeholder { color: #B0B0B0; font-style: italic; }
+
+.inputError { border-color: #E63946 !important; }
+
+.select {
+  border: 1px solid #D0D0D0;
+  border-radius: 4px;
+  padding: 10px 30px 10px 12px;
+  font-size: 14px;
+  outline: none;
+  color: #1B1B1B;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M6 9L12 15L18 9' stroke='%23697585' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 10px center;
+  appearance: none;
+  width: 100%;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.select:focus { border-color: #029491; }
+
+/* Date range row */
+.dateRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.inputWrap {
+  min-width: 0;
+}
+
+.errorMsg {
+  color: #E63946;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* ── Checkboxes ── */
+.checkboxRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #333;
+  cursor: pointer;
+  user-select: none;
+  padding: 3px 0;
+}
+
+.checkboxRow:hover { color: #029491; }
+
+.checkbox {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #029491;
+  flex-shrink: 0;
+}
+
+/* ── Bottom row ── */
+.formBottom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 32px;
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.formBottomRight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.required_note {
+  font-size: 12px;
+  color: #697585;
+  margin: 0;
+  text-align: center;
+}
+
+.submitBtn {
+  background: #6477D4;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  width: 100%;
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: #5364C0;
+  transform: translateY(-1px);
+}
+
+.submitBtn:disabled {
+  background: #B0BFEE;
+  cursor: not-allowed;
+}
+
+/* ── Right illustration ── */
+.pageRight {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.floatingImages {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0 10px;
+  margin-bottom: -20px;
+}
+
+.floatDoc {
+  width: 80px;
+  height: auto;
+}
+
+.floatFolders {
+  width: 100px;
+  height: auto;
+}
+
+.mainIllustration {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 60px;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 1024px) {
+  .pageInner {
+    grid-template-columns: 1fr;
+    padding: 48px 24px 60px;
+  }
+  .pageRight { display: none; }
+}
+
+@media (max-width: 700px) {
+  .formGrid { grid-template-columns: 1fr; }
+  .card { padding: 24px 20px 20px; }
+  .title { font-size: 34px; }
+  .dateRow { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 500px) {
+  .pageInner { padding: 36px 16px 48px; }
+  .title { font-size: 28px; }
+}
