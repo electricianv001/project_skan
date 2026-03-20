@@ -1,0 +1,72 @@
+.footer {
+  background: #029491;
+  color: #fff;
+  margin-top: auto;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 32px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  text-decoration: none;
+  display: inline-flex;
+}
+
+.logoImg {
+  height: 80px;
+  width: auto;
+}
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: right;
+}
+
+.contacts p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.9);
+  margin: 0;
+}
+
+.contactLink {
+  font-size: 13px;
+  color: rgba(255,255,255,0.9);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.contactLink:hover { color: #fff; }
+
+.bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding: 12px 40px;
+}
+
+.bottom p {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-size: 12px;
+  color: rgba(255,255,255,0.7);
+  text-align: right;
+}
+
+@media (max-width: 700px) {
+  .inner { flex-direction: column; align-items: flex-start; padding: 28px 20px; gap: 20px; }
+  .contacts { text-align: left; }
+  .bottom { padding: 12px 20px; }
+  .bottom p { text-align: left; }
+}
